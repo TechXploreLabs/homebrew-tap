@@ -11,7 +11,7 @@ class Seristack < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.12/seristack_0.4.12_darwin_amd64.tar.gz"
-      sha256 "ca7a8c133d48c737a374f5715f436b5d16acc4d761382657869766f4d3cfc45c"
+      sha256 "b6ceec34e8f344aac9aa075d020930748533871fc5144457b824e754d974b4fe"
 
       define_method(:install) do
         bin.install "seristack"
@@ -19,7 +19,7 @@ class Seristack < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.12/seristack_0.4.12_darwin_arm64.tar.gz"
-      sha256 "fa4a18b20d96d122d1368bfbccc05b7bb1d7349713abb57493592ea00f09dc7e"
+      sha256 "fb6c65f07edc147b857225b73fbc5401177194fb7cc2713e6f77ba779448c64e"
 
       define_method(:install) do
         bin.install "seristack"
@@ -30,14 +30,14 @@ class Seristack < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.12/seristack_0.4.12_linux_amd64.tar.gz"
-      sha256 "e56fbcfe17d545a252dcbf927684a481e479c6a72b10c9557b3cf2bff2a9a27d"
+      sha256 "0d0ed0287d47b41832dba1425ea768b175e0179dfcee722a1eece0904314d55d"
       define_method(:install) do
         bin.install "seristack"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.12/seristack_0.4.12_linux_arm64.tar.gz"
-      sha256 "ec888d70967ab5ec6e2237e1510f2f70a32e625aae1eba8a13ca3dbf9da04ceb"
+      sha256 "6a9dc1c679721e3cfde4461cb042dec89fe3d3c29d0c4bd7da6839e3a39a110a"
       define_method(:install) do
         bin.install "seristack"
       end

@@ -5,21 +5,21 @@
 class Seristack < Formula
   desc "Seristack is a lightweight automation engine designed to bridge the gap between local task execution and remote triggers. Define your stacks in YAML, manage dependencies, and expose your automation via a built-in HTTP server."
   homepage "https://github.com/TechXploreLabs/seristack"
-  version "0.4.11"
+  version "0.4.12"
   license "Apache 2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.11/seristack_0.4.11_darwin_amd64.tar.gz"
-      sha256 "de7285c3fcee659f424558f559513117762483dcd5a30ec5f06a3e688d73cdec"
+      url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.12/seristack_0.4.12_darwin_amd64.tar.gz"
+      sha256 "ca7a8c133d48c737a374f5715f436b5d16acc4d761382657869766f4d3cfc45c"
 
       define_method(:install) do
         bin.install "seristack"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.11/seristack_0.4.11_darwin_arm64.tar.gz"
-      sha256 "9c01717e0b8c7f9c271fb6fe68b80e7b5739af4121ef2743f10f05eede308ad3"
+      url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.12/seristack_0.4.12_darwin_arm64.tar.gz"
+      sha256 "fa4a18b20d96d122d1368bfbccc05b7bb1d7349713abb57493592ea00f09dc7e"
 
       define_method(:install) do
         bin.install "seristack"
@@ -29,15 +29,15 @@ class Seristack < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.11/seristack_0.4.11_linux_amd64.tar.gz"
-      sha256 "aa98972aa2b5fedc76abcca346322094738b8ae32f9aa356397e9bcbab3e701e"
+      url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.12/seristack_0.4.12_linux_amd64.tar.gz"
+      sha256 "e56fbcfe17d545a252dcbf927684a481e479c6a72b10c9557b3cf2bff2a9a27d"
       define_method(:install) do
         bin.install "seristack"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.11/seristack_0.4.11_linux_arm64.tar.gz"
-      sha256 "2afd1a9e0eae5872a4c416c3ab7f968455c283535fefb4ccb3bf0eb738778fc1"
+      url "https://github.com/TechXploreLabs/seristack/releases/download/v0.4.12/seristack_0.4.12_linux_arm64.tar.gz"
+      sha256 "ec888d70967ab5ec6e2237e1510f2f70a32e625aae1eba8a13ca3dbf9da04ceb"
       define_method(:install) do
         bin.install "seristack"
       end
